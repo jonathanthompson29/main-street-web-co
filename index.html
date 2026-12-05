@@ -199,7 +199,7 @@ $("sum").innerHTML=h;return h}
 $("pkg").onchange=calc;$("logo").onchange=calc;
 document.querySelectorAll("[data-pkg]").forEach(function(a){a.addEventListener("click",function(){$("pkg").value=a.getAttribute("data-pkg");calc()})});
 calc();
-function esc(s){return String(s).replace(/[&<>"/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 var req=[["pkg","Please choose a package."],["biz","Business name is required."],["nm","Contact name is required."],["ph","Phone is required."],["em","Email is required."]];
 $("f").addEventListener("submit",function(e){e.preventDefault();
 var bad=false,first=null;
