@@ -209,9 +209,9 @@ el.classList.toggle("err",!!msg);m.textContent=msg;if(msg){bad=true;if(!first)fi
 $("fe").textContent="";
 if(bad){first.focus();return}
 var k=$("pkg").value,p=PK[k],lg=$("logo").checked&&k!=="t3";
-var data={_subject:"New website order — "+$("biz").value.trim(),package:p[0],logo_addon:lg?"Yes (+$250)":"No",business_name:$("biz").value.trim(),contact_name:$("nm").value.trim(),customer_phone:$("ph").value.trim(),customer_email:$("em").value.trim(),notes:$("nt").value.trim()||"(none)",_template:"table",_captcha:"false"};
-if(k!=="t3"){var t=p[1]+(lg?250:0);data.total=usd(t);data.deposit=usd(t/2);data.balance_at_launch=usd(t/2)}
-done(k,data)});
+var data={_subject:"New order — Main Street Web Co. website",_template:"table",_captcha:"false",package:p[0],logo_addon:lg?"Yes":"No",business_name:$("biz").value.trim(),contact_name:$("nm").value.trim(),customer_email:$("em").value.trim(),customer_phone:$("ph").value.trim(),notes:$("nt").value.trim()||"(none)"};
+if(k!=="t3"){var t=p[1]+(lg?250:0);data.total=usd(t);data.deposit=usd(t/2);data.deposit_due=usd(t/2);data.balance_at_launch=usd(t/2)}else{data.total="Priced after evaluation";data.deposit="Priced after evaluation";data.deposit_due="Priced after evaluation";data.balance_at_launch="Priced after evaluation"}
+fetch("https://formsubmit.co/ajax/mainstreetwebco.al@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).catch(function(e){console.log("Order email failed",e)});done(k,data)});
 function done(k,d){
 var s=(k==="t3")?"<p>"+T3+"</p>":"<p>Total "+d.total+" · Deposit "+d.deposit+" · Balance at launch "+d.balance_at_launch+"</p>";
 $("f").style.display="none";var o=$("ok");o.style.display="block";
