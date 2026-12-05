@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Main Street Web Co. — Websites for Small Business, Leesburg, Alabama</title>
+<style>
+:root{--navy:#0b1b3a;--navy2:#13294f;--gold:#e8b44a;--gold2:#f5d58a;--cream:#fbf7ee;--ink:#1a2236;--mut:#5b6578;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream)}
+h1,h2,h3{font-family:"Arial Black","Segoe UI",Impact,sans-serif;font-weight:900;line-height:1.1;letter-spacing:-.02em;margin:0 0 .5em}
+h2{font-size:clamp(1.8rem,5vw,2.6rem)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:68px 0}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--gold);background:var(--gold);color:var(--navy);cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.dark{background:var(--navy);border-color:var(--navy);color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:1.05rem;line-height:1.1}
+.brand small{display:block;color:var(--gold);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
+nav{display:none;gap:22px;align-items:center}
+nav a{color:#dfe6f5;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--gold)}
+#mb{background:none;border:2px solid var(--gold);color:var(--gold);border-radius:8px;padding:6px 12px;font-weight:800;font-size:1rem}
+#mm{display:none;background:var(--navy2);padding:8px 20px 16px}
+#mm.open{display:block}
+#mm a{display:block;color:#fff;text-decoration:none;padding:10px 0;font-weight:700;border-bottom:1px solid #26407a}
+@media(min-width:820px){nav{display:flex}#mb,#mm{display:none!important}}
+.hero{background:radial-gradient(circle at 85% 10%,#1d3a73 0,var(--navy) 55%);color:#fff;padding:72px 0 0;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.1rem,7vw,3.9rem);max-width:15em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{max-width:34em;color:#c9d4ec;font-size:1.1rem}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 54px}
+.street{display:block;width:100%;height:auto;margin-top:10px}
+.awn{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 28px,var(--navy2) 28px 56px)}
+.eyebrow{color:#b07f12;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:8px}
+.grid{display:grid;gap:18px}
+@media(min-width:640px){.g2{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border-radius:16px;padding:26px;border:1px solid #e7dfca;box-shadow:0 6px 18px rgba(11,27,58,.06)}
+.card h3{font-size:1.2rem}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:900;margin-bottom:14px}
+.price{font-family:"Arial Black",sans-serif;color:var(--navy);font-size:1.3rem}
+.dark-sec{background:var(--navy);color:#fff}
+.dark-sec .eyebrow{color:var(--gold)}
+.pcard{background:var(--navy2);border:1px solid #2a4580;border-radius:18px;padding:28px;display:flex;flex-direction:column}
+.pcard.pop{background:#fff;color:var(--ink);border:3px solid var(--gold);position:relative}
+.pcard .big{font-family:"Arial Black",sans-serif;font-size:2.4rem;color:var(--gold);line-height:1}
+.pcard.pop .big{color:var(--navy)}
+.pcard ul{padding-left:18px;margin:14px 0 22px;flex:1}
+.pcard .btn{text-align:center}
+.pcard.pop .btn{background:var(--navy);color:var(--gold);border-color:var(--navy)}
+.tag{position:absolute;top:-14px;right:20px;background:var(--gold);color:var(--navy);font-weight:800;font-size:.75rem;padding:4px 12px;border-radius:999px}
+.addon{margin-top:20px;border:2px dashed var(--gold);border-radius:14px;padding:16px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.addon b.p{color:var(--gold);font-family:"Arial Black",sans-serif;font-size:1.5rem}
+.steps{list-style:none;padding:0;margin:0 0 26px;counter-reset:s;display:grid;gap:14px}
+.steps li{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #e7dfca;border-radius:14px;padding:16px 18px}
+.steps li:before{counter-increment:s;content:counter(s);flex:none;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:900}
+.steps b{display:block}
+.banner{background:var(--gold);color:var(--navy);border-radius:14px;padding:18px 22px;font-weight:900;font-size:1.15rem;text-align:center}
+.about{display:grid;gap:30px;align-items:center}
+@media(min-width:820px){.about{grid-template-columns:1.2fr 1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--navy);color:var(--gold);padding:8px 16px;border-radius:999px;font-weight:700}
+.panel{background:#fff;border-radius:18px;padding:26px;border:1px solid #e7dfca}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:.9rem;display:block;margin-bottom:4px}
+input,select,textarea{width:100%;padding:12px;border:2px solid #d8cfb6;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy)}
+.err{border-color:#c0392b!important}
+.msg{color:#c0392b;font-size:.85rem;min-height:1em}
+.chk{display:flex;gap:10px;align-items:center;font-weight:600}
+.chk input{width:20px;height:20px}
+.sum{background:var(--navy);color:#fff;border-radius:14px;padding:18px 20px}
+.sum h3{color:var(--gold);font-size:1.05rem}
+.sum .r{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px solid #26407a}
+.sum .r:last-child{border:0}
+.sum p{margin:6px 0 0}
+.two{display:grid;gap:14px}
+@media(min-width:640px){.two{grid-template-columns:1fr 1fr}}
+#ok{display:none}
+footer{background:var(--navy);color:#c9d4ec;padding:44px 0 30px;text-align:center}
+footer .brand{justify-content:center;margin-bottom:12px}
+footer p{margin:6px 0}
+@media(prefers-color-scheme:dark){body{background:#0e1424;color:#e8ecf6}.card,.panel,.steps li{background:#16203a;border-color:#2a3a63;color:#e8ecf6}.price,.card .ic{color:var(--gold)}.eyebrow{color:var(--gold)}input,select,textarea{background:#0e1424;color:#e8ecf6;border-color:#34487a}.pcard.pop{background:#16203a;color:#e8ecf6}.pcard.pop .big{color:var(--gold)}.pcard.pop .btn{background:var(--gold);color:var(--navy);border-color:var(--gold)}.btn.dark{background:var(--gold);color:var(--navy);border-color:var(--gold)}.card .ic{background:#0b1b3a}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="14" fill="#0b1b3a"/><path d="M10 24h44l-3-10H13z" fill="#e8b44a"/><path d="M16 14l-3 10h6l2-10zm10 0l-1 10h6l1-10zm10 0l1 10h6l-1-10zm10 0l2 10h6l-3-10z" fill="#13294f" opacity=".55"/><path d="M10 24q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q4 6 8 0q2 3 2 0" fill="#f5d58a"/><rect x="14" y="31" width="36" height="22" fill="#fbf7ee"/><rect x="18" y="35" width="13" height="10" fill="#13294f"/><rect x="36" y="35" width="10" height="18" rx="1" fill="#e8b44a"/><circle cx="43" cy="45" r="1.1" fill="#0b1b3a"/><rect x="8" y="53" width="48" height="3" rx="1.5" fill="#e8b44a"/></symbol></defs></svg>
+
+<header><div class="wrap">
+<a class="brand" href="#top"><svg width="42" height="42"><use href="#mark"/></svg><span>Main Street Web Co.<small>Leesburg, Alabama</small></span></a>
+<nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#contact">Contact</a><a class="btn" href="#order" style="padding:8px 18px">Start Your Order</a></nav>
+<button id="mb" aria-label="Menu" aria-expanded="false">Menu</button></div>
+<div id="mm"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#order">Start Your Order</a></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="eyebrow" style="color:var(--gold)">Websites for Main Street businesses</div>
+<h1>A real website for your business — <em>at a price a small business can actually pay.</em></h1>
+<p>Clean, fast, phone-friendly sites for contractors, restaurants, realtors and doctors’ offices. Built by a small team right here in Leesburg, Alabama.</p>
+<div class="cta"><a class="btn" href="#pricing">See Pricing</a><a class="btn ghost" href="#order">Start Your Order</a></div></div>
+<svg class="street" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="118" width="1200" height="2" fill="#e8b44a"/>
+<g fill="#13294f"><rect x="40" y="50" width="120" height="70"/><rect x="190" y="30" width="100" height="90"/><rect x="320" y="60" width="140" height="60"/><rect x="760" y="40" width="110" height="80"/><rect x="900" y="58" width="130" height="62"/><rect x="1060" y="24" width="100" height="96"/></g>
+<g fill="#e8b44a"><path d="M40 50h120l-6-12H46z"/><path d="M190 30h100l-5-12h-90z"/><path d="M320 60h140l-6-12H326z"/><path d="M760 40h110l-6-12h-98z"/><path d="M900 58h130l-6-12H906z"/><path d="M1060 24h100l-5-12h-90z"/></g>
+<g fill="#f5d58a" opacity=".85"><rect x="56" y="74" width="30" height="20"/><rect x="210" y="56" width="22" height="18"/><rect x="340" y="82" width="34" height="20"/><rect x="780" y="64" width="28" height="18"/><rect x="920" y="82" width="30" height="20"/><rect x="1080" y="50" width="24" height="20"/></g>
+<g fill="#e8b44a"><rect x="560" y="40" width="4" height="78"/><circle cx="562" cy="38" r="9"/><rect x="660" y="40" width="4" height="78"/><circle cx="662" cy="38" r="9"/></g></svg>
+<div class="awn"></div></div>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow">What we do</div><h2>Everything a small business needs online</h2>
+<div class="grid g3">
+<div class="card"><div class="ic">1</div><h3>Brochure Websites</h3><div class="price">Tier 1 · $350</div><p>A polished site that tells customers who you are, what you do and how to reach you.</p></div>
+<div class="card"><div class="ic">2</div><h3>Websites with Online Ordering</h3><div class="price">Tier 2 · $500</div><p>Everything in Tier 1, plus an order flow so customers can request and pay for orders with Stripe Payment Links.</p></div>
+<div class="card"><div class="ic">★</div><h3>Logo Design</h3><div class="price">Add-on · +$250</div><p>A simple, memorable logo made for your business and used across your site.</p></div>
+<div class="card"><div class="ic">3</div><h3>3 Months of Care Included</h3><p>Every Tier 1 and Tier 2 site includes three months of care and two rounds of revisions.</p></div>
+<div class="card"><div class="ic">◎</div><h3>Help Getting Found Locally</h3><p>Clear local wording and tidy page basics so nearby customers can find you.</p></div>
+<div class="card"><div class="ic">▯</div><h3>Made for Phones First</h3><p>Most customers visit on a phone, so every site is designed for small screens first, then scaled up.</p></div>
+</div></div></section>
+
+
+<section id="pricing" class="dark-sec"><div class="wrap">
+<div class="eyebrow">Pricing</div><h2>Simple, honest prices</h2>
+<div class="grid g3">
+<div class="pcard"><h3>Tier 1 — Brochure Website</h3><div class="big">$350</div><small>one-time</small><ul><li>Custom single-site build</li><li>3 months of care</li><li>2 revision rounds</li><li>Free HTTPS</li></ul><a class="btn" href="#order" data-pkg="t1">Choose Tier 1</a></div>
+<div class="pcard pop"><span class="tag">Most popular</span><h3>Tier 2 — Website + Online Ordering</h3><div class="big">$500</div><small>one-time</small><ul><li>Everything in Tier 1</li><li>Order flow for customers</li><li>Stripe Payment Links</li><li>Orders arrive in your inbox</li></ul><a class="btn" href="#order" data-pkg="t2">Choose Tier 2</a></div>
+<div class="pcard"><h3>Tier 3 — Full E-Commerce</h3><div class="big" style="font-size:1.6rem">Priced after evaluation</div><small>&nbsp;</small><ul><li>For a complete online store — catalog, cart, and checkout.</li></ul><a class="btn" href="#order" data-pkg="t3">Ask About Tier 3</a></div></div>
+<div class="addon"><div><b>Logo Design add-on</b><br><small>Available with Tier 1 or Tier 2</small></div><b class="p">+$250</b></div>
+<p style="color:#c9d4ec;margin-top:18px">Half is due up front and half at launch. There is no monthly build fee.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+<div class="eyebrow">How it works</div><h2>From hello to live in about two weeks</h2>
+<ol class="steps">
+<li><div><b>Introductory call</b>A friendly chat about your business and goals.</div></li>
+<li><div><b>Website Kickoff Form</b>Tell us the details we need to get started.</div></li>
+<li><div><b>One email with everything</b>Scope, price, timeline and agreement, all in one place.</div></li>
+<li><div><b>Deposit books the build</b>Half up front reserves your spot.</div></li>
+<li><div><b>Your content — 7 days</b>Send your text, photos and prices within 7 days.</div></li>
+<li><div><b>Private preview</b>Within 5 business days of complete content.</div></li>
+<li><div><b>Launch</b>Within 2 business days of your approval.</div></li></ol>
+<div class="banner">About two weeks, deposit to launch</div></div></section>
+
+<section id="about" style="background:#f3ecd9"><div class="wrap about">
+<div><div class="eyebrow">About</div><h2>A small local company, on purpose</h2>
+<p>Main Street Web Company is a small team in Leesburg, Alabama. We build websites for local business, because the shops, trades and offices on our main streets deserve a real web presence without a big-agency bill.</p>
+<div class="chips"><span>Contractors</span><span>Restaurants</span><span>Realtors</span><span>Doctors’ offices</span></div></div>
+<svg viewBox="0 0 64 64" style="width:100%;max-width:260px;justify-self:center"><use href="#mark"/></svg></div></section>
+
+<section id="order"><div class="wrap">
+<div class="eyebrow">Start your order</div><h2>Tell us what you need</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:start">
+
+<div class="panel" id="fp"><form id="f" novalidate>
+<div><label for="pkg">Package</label><select id="pkg" name="package"><option value="">Choose a package…</option><option value="t1">Tier 1 — Brochure Website ($350)</option><option value="t2">Tier 2 — Website + Online Ordering ($500)</option><option value="t3">Tier 3 — Full E-Commerce (priced after evaluation)</option></select><div class="msg"></div></div>
+<label class="chk" id="logoRow"><input type="checkbox" id="logo" name="logo_addon"> Add logo design (+$250)</label>
+<div class="two"><div><label for="biz">Business name</label><input id="biz" name="business_name" autocomplete="organization"><div class="msg"></div></div>
+<div><label for="nm">Contact name</label><input id="nm" name="contact_name" autocomplete="name"><div class="msg"></div></div></div>
+<div class="two"><div><label for="ph">Your phone (for scheduling your call)</label><input id="ph" name="customer_phone" type="tel" autocomplete="tel"><div class="msg"></div></div>
+<div><label for="em">Your email</label><input id="em" name="customer_email" type="email" autocomplete="email"><div class="msg"></div></div></div>
+<div><label for="nt">Notes</label><textarea id="nt" name="notes" rows="3"></textarea><div class="msg"></div></div>
+<button class="btn dark" type="submit" id="sub">Submit Order</button><div class="msg" id="fe"></div></form>
+<div id="ok"></div></div>
+<div class="sum" id="sum" aria-live="polite"></div></div></div></section>
+
+<section id="contact" class="dark-sec"><div class="wrap">
+<div class="eyebrow">Contact</div><h2>Let’s talk about your site</h2>
+<div class="grid g3">
+<div class="pcard"><h3>Start Your Order</h3><p>The quickest way to begin. Fill out the order form and we’ll schedule your call.</p><a class="btn" href="#order">Open the Form</a></div>
+<div class="pcard"><h3>Email</h3><p>Questions first? Send us a note and we’ll reply.</p><a class="btn" href="mailto:mainstreetwebco.al@gmail.com">Email Us</a></div>
+<div class="pcard"><h3>Hours &amp; Area</h3><p>Our email inbox is open 24/7. Based in Leesburg, Alabama, building for local business.</p></div></div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="brand"><svg width="42" height="42"><use href="#mark"/></svg><span>Main Street Web Co.</span></div>
+<p style="color:var(--gold);font-weight:700">A real website for your business — at a price a small business can actually pay.</p>
+<p><a class="btn" href="mailto:mainstreetwebco.al@gmail.com" style="padding:8px 20px">Email Us</a></p>
+<p>© 2026 Main Street Web Company. All rights reserved.</p></div></footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var PK={t1:["Tier 1 — Brochure Website",350],t2:["Tier 2 — Website + Online Ordering",500],t3:["Tier 3 — Full E-Commerce",null]};
+var T3="Tier 3 is priced after a project evaluation — we will be in touch to schedule your introductory call and evaluate your project.";
+var mb=$("mb"),mm=$("mm");
+
+mb.onclick=function(){var o=mm.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+mm.onclick=function(){mm.classList.remove("open")};
+function usd(n){return "$"+n.toLocaleString("en-US")}
+function calc(){var k=$("pkg").value,p=PK[k];
+$("logoRow").style.display=(k==="t3")?"none":"flex";
+var h="<h3>Order summary</h3>";
+if(!p){h+="<p>Choose a package to see your summary.</p>"}
+else if(k==="t3"){h+='<div class="r"><span>Package</span><b>'+p[0]+'</b></div><p>'+T3+'</p>'}
+else{var lg=$("logo").checked,t=p[1]+(lg?250:0),d=t/2;
+h+='<div class="r"><span>'+p[0]+'</span><b>'+usd(p[1])+'</b></div>'+(lg?'<div class="r"><span>Logo design add-on</span><b>+$250</b></div>':'')+
+'<div class="r"><span>Total</span><b>'+usd(t)+'</b></div><div class="r"><span>Deposit (half)</span><b>'+usd(d)+'</b></div><div class="r"><span>Balance at launch (half)</span><b>'+usd(d)+'</b></div>'}
+$("sum").innerHTML=h;return h}
+$("pkg").onchange=calc;$("logo").onchange=calc;
+document.querySelectorAll("[data-pkg]").forEach(function(a){a.addEventListener("click",function(){$("pkg").value=a.getAttribute("data-pkg");calc()})});
+calc();
+function esc(s){return String(s).replace(/[&<>"/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var req=[["pkg","Please choose a package."],["biz","Business name is required."],["nm","Contact name is required."],["ph","Phone is required."],["em","Email is required."]];
+$("f").addEventListener("submit",function(e){e.preventDefault();
+var bad=false,first=null;
+req.forEach(function(r){var el=$(r[0]),m=el.parentNode.querySelector(".msg"),v=el.value.trim(),msg="";
+if(!v)msg=r[1];else if(r[0]==="em"&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))msg="Please enter a valid email.";
+el.classList.toggle("err",!!msg);m.textContent=msg;if(msg){bad=true;if(!first)first=el}});
+$("fe").textContent="";
+if(bad){first.focus();return}
+var k=$("pkg").value,p=PK[k],lg=$("logo").checked&&k!=="t3";
+var data={_subject:"New website order — "+$("biz").value.trim(),package:p[0],logo_addon:lg?"Yes (+$250)":"No",business_name:$("biz").value.trim(),contact_name:$("nm").value.trim(),customer_phone:$("ph").value.trim(),customer_email:$("em").value.trim(),notes:$("nt").value.trim()||"(none)",_template:"table",_captcha:"false"};
+if(k!=="t3"){var t=p[1]+(lg?250:0);data.total=usd(t);data.deposit=usd(t/2);data.balance_at_launch=usd(t/2)}
+done(k,data)});
+function done(k,d){
+var s=(k==="t3")?"<p>"+T3+"</p>":"<p>Total "+d.total+" · Deposit "+d.deposit+" · Balance at launch "+d.balance_at_launch+"</p>";
+$("f").style.display="none";var o=$("ok");o.style.display="block";
+o.innerHTML="<h3>Order received — thank you!</h3><p><b>"+esc(d.package)+"</b>"+(d.logo_addon[0]==="Y"?" + logo design":"")+" for "+esc(d.business_name)+"</p>"+s+"<p><b>No payment has been taken.</b></p><p>"+(k==="t3"?"We will be in touch to schedule your introductory call and evaluate your project.":"We will be in touch to schedule your introductory call.")+"</p><a class='btn dark' href='#top'>Back to Top</a>";
+
+o.scrollIntoView({behavior:"smooth",block:"center"})}
+})();
+</script></body></html>
