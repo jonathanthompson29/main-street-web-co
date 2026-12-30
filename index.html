@@ -168,13 +168,13 @@ footer p{margin:6px 0}
 <div class="grid g3">
 <div class="pcard"><h3>Step 1 — Kickoff Form</h3><p>Tell us about your business and what you need. It takes a few minutes and gives us everything we need to prepare your price.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdtIpzvkk0XByFcEJhu-JyEAPJVrBk2HUumQLEdvlZC3gxwtw/viewform" target="_blank" rel="noopener">Start the Form</a></div>
 <div class="pcard"><h3>Step 2 — Book Your Call</h3><p>Pick a time that suits you and book your introductory call. It is held over Google Meet — the link arrives with your booking confirmation.</p><a class="btn" href="https://calendly.com/mainstreetwebco-al/30min" target="_blank" rel="noopener">Book a Call</a></div>
-<div class="pcard"><h3>Email</h3><p>Questions first? Send us a note and we’ll reply. Based in Leesburg, Alabama, building for local business.</p><a class="btn" href="mailto:mainstreetwebco.al@gmail.com">Email Us</a></div></div></div></section>
+<div class="pcard"><h3>Email</h3><p>Questions first? Send us a note and we’ll reply. Based in Leesburg, Alabama, building for local business.</p><a class="btn" href="mailto:contact@mainstreetwebco-al.com">Email Us</a></div></div></div></section>
 </main>
 
 <footer><div class="wrap">
 <div class="brand"><svg width="42" height="42"><use href="#mark"/></svg><span>Main Street Web Co.</span></div>
 <p style="color:var(--gold);font-weight:700">A real website for your business — at a price a small business can actually pay.</p>
-<p><a class="btn" href="mailto:mainstreetwebco.al@gmail.com" style="padding:8px 20px">Email Us</a></p>
+<p><a class="btn" href="mailto:contact@mainstreetwebco-al.com" style="padding:8px 20px">Email Us</a></p>
 <p>© 2026 Main Street Web Company. All rights reserved.</p></div></footer>
 
 <script>
@@ -211,7 +211,7 @@ if(bad){first.focus();return}
 var k=$("pkg").value,p=PK[k],lg=$("logo").checked&&k!=="t3";
 var data={_subject:"New order — Main Street Web Co. website",_template:"table",_captcha:"false",package:p[0],logo_addon:lg?"Yes":"No",business_name:$("biz").value.trim(),contact_name:$("nm").value.trim(),customer_email:$("em").value.trim(),customer_phone:$("ph").value.trim(),notes:$("nt").value.trim()||"(none)"};
 if(k!=="t3"){var t=p[1]+(lg?250:0);data.total=usd(t);data.deposit=usd(t/2);data.deposit_due=usd(t/2);data.balance_at_launch=usd(t/2)}else{data.total="Priced after evaluation";data.deposit="Priced after evaluation";data.deposit_due="Priced after evaluation";data.balance_at_launch="Priced after evaluation"}
-fetch("https://formsubmit.co/ajax/mainstreetwebco.al@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).catch(function(e){console.log("Order email failed",e)});done(k,data)});
+fetch("https://formsubmit.co/ajax/contact@mainstreetwebco-al.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)}).catch(function(e){console.log("Order email failed",e)});done(k,data)});
 function done(k,d){
 var s=(k==="t3")?"<p>"+T3+"</p>":"<p>Total "+d.total+" · Deposit "+d.deposit+" · Balance at launch "+d.balance_at_launch+"</p>";
 $("f").style.display="none";var o=$("ok");o.style.display="block";
